@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Letter - Shubhankar Chavan for TAC Security India</title>
+  <style>
+    :root {
+      --tac-blue: #0e62aa;
+      --tac-cyan: #1cace7;
+      --tac-teal: #00a99d;
+      --tac-black: #000000;
+      --tac-ink: #ffffff;
+      --tac-gray: #5a5a5a;
+      --paper: #02050a;
+      --panel: rgba(5, 12, 22, 0.84);
+      --panel-strong: rgba(6, 17, 32, 0.94);
+      --line: rgba(255, 255, 255, 0.16);
+      --muted: #a9b8c8;
+      --shadow: 0 30px 95px rgba(0, 0, 0, 0.58);
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-height: 100%;
+      background: var(--paper);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--tac-ink);
+      background:
+        radial-gradient(circle at 9% 11%, rgba(28, 172, 231, 0.34), transparent 28rem),
+        radial-gradient(circle at 92% 10%, rgba(0, 169, 157, 0.22), transparent 24rem),
+        radial-gradient(circle at 66% 86%, rgba(14, 98, 170, 0.36), transparent 30rem),
+        linear-gradient(135deg, #02050a 0%, #061422 43%, #03070e 100%);
+      overflow-x: hidden;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    body::before {
+      opacity: 0.28;
+      background-image:
+        linear-gradient(rgba(28, 172, 231, 0.12) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(28, 172, 231, 0.12) 1px, transparent 1px);
+      background-size: 36px 36px;
+      mask-image: linear-gradient(to bottom, black 0%, transparent 78%);
+    }
+
+    body::after {
+      background:
+        linear-gradient(115deg, transparent 0 17%, rgba(28, 172, 231, 0.14) 17% 18%, transparent 18% 100%),
+        linear-gradient(25deg, transparent 0 57%, rgba(0, 169, 157, 0.12) 57% 58%, transparent 58% 100%),
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 90px);
+      opacity: 0.8;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0;
+    }
+
+    .letter-shell {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.035)),
+        var(--panel);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(22px);
+    }
+
+    .letter-shell::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      height: 6px;
+      z-index: 2;
+      background: linear-gradient(90deg, var(--tac-blue), var(--tac-cyan), var(--tac-teal), #ffffff);
+    }
+
+    .letter-shell::after {
+      content: "";
+      position: absolute;
+      width: 690px;
+      height: 690px;
+      right: -285px;
+      top: -275px;
+      border-radius: 50%;
+      background: conic-gradient(from 220deg, rgba(28, 172, 231, 0), rgba(28, 172, 231, 0.34), rgba(0, 169, 157, 0.30), rgba(14, 98, 170, 0.32), rgba(28, 172, 231, 0));
+      filter: blur(9px);
+      opacity: 0.62;
+      pointer-events: none;
+    }
+
+    .hero {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 34px;
+      padding: 52px 54px 30px;
+      align-items: start;
+    }
+
+    .logo-card {
+      width: min(376px, 100%);
+      padding: 14px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 22px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(235, 250, 255, 0.92)),
+        #ffffff;
+      box-shadow: 0 20px 55px rgba(28, 172, 231, 0.2);
+    }
+
+    .tac-logo {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .company-badge {
+      width: fit-content;
+      margin-top: 24px;
+      padding: 9px 14px;
+      border: 1px solid rgba(28, 172, 231, 0.42);
+      border-radius: 999px;
+      background: rgba(28, 172, 231, 0.11);
+      color: #bbecff;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 18px 0 0;
+      max-width: 720px;
+      font-size: clamp(38px, 6vw, 72px);
+      line-height: 0.94;
+      letter-spacing: 0;
+      text-wrap: balance;
+    }
+
+    .role-gradient {
+      display: block;
+      background: linear-gradient(90deg, #ffffff 0%, #dff7ff 20%, #77ddff 52%, #79fff4 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 40px rgba(28, 172, 231, 0.22);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .meta-card {
+      min-height: 106px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.07);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+    }
+
+    .meta-label {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 850;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    .meta-card strong {
+      display: block;
+      font-size: 15px;
+      line-height: 1.35;
+    }
+
+    .risk-strip {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      min-height: auto;
+      padding: 14px;
+    }
+
+    .risk-unit {
+      min-height: 56px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      color: #eefbff;
+      font-size: 12px;
+      font-weight: 850;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .body {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 330px;
+      gap: 28px;
+      padding: 10px 54px 54px;
+    }
+
+    .letter-main {
+      display: grid;
+      gap: 22px;
+    }
+
+    .section {
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.105), rgba(255, 255, 255, 0.035)),
+        rgba(3, 8, 16, 0.76);
+      padding: 26px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    }
+
+    .salutation {
+      font-size: 20px;
+      font-weight: 850;
+      color: #ffffff;
+    }
+
+    .section h2 {
+      margin: 0 0 14px;
+      color: #ffffff;
+      font-size: 21px;
+      letter-spacing: 0;
+    }
+
+    .section p {
+      margin: 0;
+      color: #dbe8f5;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+
+    .section p + p {
+      margin-top: 14px;
+    }
+
+    .highlight {
+      color: #ffffff;
+      font-weight: 850;
+    }
+
+    .accent-cyan {
+      color: #7ddfff;
+    }
+
+    .accent-teal {
+      color: #7ffdf3;
+    }
+
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .pillar {
+      position: relative;
+      min-height: 130px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.035)),
+        rgba(255, 255, 255, 0.04);
+    }
+
+    .pillar::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 5px;
+      background: var(--stripe, var(--tac-cyan));
+      box-shadow: 0 0 24px var(--stripe, var(--tac-cyan));
+    }
+
+    .pillar h3 {
+      margin: 0 0 8px;
+      color: #ffffff;
+      font-size: 16px;
+      letter-spacing: 0;
+    }
+
+    .pillar p {
+      color: #becddf;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .tag {
+      padding: 9px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      background: rgba(28, 172, 231, 0.09);
+      color: #f6fbff;
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .commitment {
+      position: relative;
+      overflow: hidden;
+      border-color: rgba(0, 169, 157, 0.35);
+      background:
+        linear-gradient(135deg, rgba(14, 98, 170, 0.18), rgba(28, 172, 231, 0.10) 48%, rgba(0, 169, 157, 0.16)),
+        var(--panel-strong);
+    }
+
+    .commitment::after {
+      content: "";
+      position: absolute;
+      inset: auto 22px 22px auto;
+      width: 132px;
+      height: 132px;
+      border: 1px solid rgba(0, 169, 157, 0.35);
+      border-radius: 28px;
+      transform: rotate(18deg);
+      opacity: 0.3;
+    }
+
+    .side-panel {
+      display: grid;
+      gap: 18px;
+      align-content: start;
+    }
+
+    .profile-card,
+    .mini-panel {
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.04)),
+        rgba(4, 10, 19, 0.78);
+    }
+
+    .profile-card {
+      padding: 24px;
+    }
+
+    .avatar {
+      width: 82px;
+      height: 82px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 24px;
+      background: linear-gradient(135deg, var(--tac-blue), var(--tac-cyan) 48%, var(--tac-teal));
+      color: #ffffff;
+      font-size: 27px;
+      font-weight: 950;
+      box-shadow: 0 18px 52px rgba(28, 172, 231, 0.24);
+    }
+
+    .profile-card h2 {
+      margin: 18px 0 5px;
+      font-size: 25px;
+      letter-spacing: 0;
+    }
+
+    .profile-card .sub {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.065);
+      color: #eef8ff;
+      font-size: 13px;
+      font-weight: 750;
+      word-break: break-word;
+      transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+    }
+
+    .contact-link:hover {
+      transform: translateY(-2px);
+      border-color: rgba(28, 172, 231, 0.6);
+      background: rgba(28, 172, 231, 0.12);
+    }
+
+    .dot {
+      flex: 0 0 auto;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--dot, var(--tac-cyan));
+      box-shadow: 0 0 18px var(--dot, var(--tac-cyan));
+    }
+
+    .mini-panel {
+      padding: 22px;
+    }
+
+    .mini-panel h3 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: #ffffff;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .mini-panel p {
+      margin: 0;
+      color: #c9d7e8;
+      font-size: 14px;
+      line-height: 1.64;
+    }
+
+    .score-card {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .score {
+      width: 92px;
+      height: 92px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at center, rgba(255, 255, 255, 0.1) 0 44%, transparent 45%),
+        conic-gradient(var(--tac-teal) 0 72%, rgba(255, 255, 255, 0.12) 72% 100%);
+      color: #ffffff;
+      font-size: 28px;
+      font-weight: 950;
+      box-shadow: 0 0 42px rgba(0, 169, 157, 0.18);
+    }
+
+    .closing {
+      position: relative;
+      z-index: 3;
+      padding: 0 54px 54px;
+    }
+
+    .signature {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: end;
+      margin-bottom: 26px;
+      padding: 24px 26px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .signature p {
+      margin: 0;
+      color: #cbd9e9;
+      line-height: 1.6;
+    }
+
+    .signature strong {
+      display: block;
+      margin-top: 4px;
+      color: #ffffff;
+      font-size: 22px;
+    }
+
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--tac-cyan), var(--tac-teal));
+      color: #021019;
+      font-size: 14px;
+      font-weight: 950;
+      box-shadow: 0 18px 42px rgba(28, 172, 231, 0.24);
+      white-space: nowrap;
+    }
+
+    .wish {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(26px, 5vw, 46px);
+      border: 1px solid rgba(28, 172, 231, 0.42);
+      border-radius: 28px;
+      background:
+        linear-gradient(110deg, rgba(14, 98, 170, 0.30), rgba(28, 172, 231, 0.22) 48%, rgba(0, 169, 157, 0.28)),
+        rgba(255, 255, 255, 0.07);
+      box-shadow:
+        0 0 80px rgba(28, 172, 231, 0.2),
+        inset 0 0 54px rgba(0, 169, 157, 0.09);
+    }
+
+    .wish::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+        linear-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+      opacity: 0.18;
+    }
+
+    .wish h2 {
+      position: relative;
+      margin: 0;
+      max-width: 980px;
+      font-size: clamp(30px, 5vw, 58px);
+      line-height: 1.04;
+      letter-spacing: 0;
+      text-shadow:
+        0 0 20px rgba(255, 255, 255, 0.18),
+        0 0 52px rgba(28, 172, 231, 0.38);
+    }
+
+    .print-note {
+      margin-top: 16px;
+      color: rgba(255, 255, 255, 0.46);
+      font-size: 12px;
+      text-align: center;
+    }
+
+    @media (max-width: 920px) {
+      .hero,
+      .body,
+      .signature {
+        grid-template-columns: 1fr;
+      }
+
+      .body {
+        padding-top: 4px;
+      }
+
+      .signature {
+        align-items: start;
+      }
+
+      .cta {
+        width: fit-content;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        width: min(100% - 18px, 1120px);
+        padding: 9px 0;
+      }
+
+      .letter-shell {
+        border-radius: 20px;
+      }
+
+      .hero,
+      .body,
+      .closing {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+
+      .hero {
+        padding-top: 34px;
+      }
+
+      .meta-grid,
+      .pillar-grid,
+      .risk-strip,
+      .score-card {
+        grid-template-columns: 1fr;
+      }
+
+      .section,
+      .profile-card,
+      .mini-panel,
+      .signature {
+        border-radius: 18px;
+      }
+
+      .tag {
+        white-space: normal;
+      }
+    }
+
+    @media print {
+      body {
+        background: #02050a;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .page {
+        width: 100%;
+        padding: 0;
+      }
+
+      .letter-shell {
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      .contact-link:hover {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="letter-shell" aria-label="Application letter for TAC Security India">
+      <header class="hero">
+        <section>
+          <div class="logo-card" aria-label="TAC Security logo">
+            <img class="tac-logo" src="https://tacsecurity.com/wp-content/uploads/2024/12/TAC-Security-Logo-With-Tagline-Gradient-COLOR-1.pdf.png" alt="TAC Security" />
+          </div>
+          <div class="company-badge">Application letter - TAC Security India</div>
+          <h1>
+            Vulnerability Management Specialist / Pen Tester
+            <span class="role-gradient">focused on risk-based security outcomes.</span>
+          </h1>
+        </section>
+
+        <aside class="meta-grid" aria-label="Role metadata">
+          <div class="meta-card">
+            <span class="meta-label">Company</span>
+            <strong>TAC Security India</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Type</span>
+            <strong>Product / Cybersecurity</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Focus</span>
+            <strong>Vulnerability Assessment, ESOF Platform, Enterprise Security</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Submission</span>
+            <strong><a href="mailto:hr@tacsecurity.com">hr@tacsecurity.com</a></strong>
+          </div>
+          <div class="meta-card risk-strip" aria-label="Security workflow">
+            <span class="risk-unit">Discover</span>
+            <span class="risk-unit">Validate</span>
+            <span class="risk-unit">Prioritize</span>
+            <span class="risk-unit">Remediate</span>
+          </div>
+        </aside>
+      </header>
+
+      <section class="body">
+        <div class="letter-main">
+          <section class="section">
+            <p class="salutation">Dear TAC Security India Hiring Team,</p>
+            <p>
+              I am Shubhankar Chavan from MIT-ADT University, writing to express my interest in the
+              <span class="highlight">Vulnerability Management Specialist / Pen Tester</span> opportunity at TAC Security India.
+              TAC Security immediately stands out to me because it is building around one of the most important problems in cybersecurity: helping enterprises understand vulnerability risk clearly, prioritize what matters, and act before exposure becomes impact.
+            </p>
+          </section>
+
+          <section class="section">
+            <h2>Why TAC Security</h2>
+            <p>
+              TAC Security's work around <span class="accent-cyan">ESOF, risk and vulnerability management, AI-based security intelligence, and enterprise-grade protection</span> aligns strongly with the direction I want to grow in. I am especially drawn to the way TAC connects vulnerability discovery with business risk, remediation focus, and measurable security improvement.
+            </p>
+            <p>
+              Your careers page describes a team of talented, passionate people and highlights TAC as a global pioneer protecting Fortune 500 companies, leading enterprises, and governments through the <span class="accent-teal">ESOF platform</span>. That combination of product depth and real-world security impact is exactly the environment where I want to contribute, learn, and sharpen my skills.
+            </p>
+          </section>
+
+          <section class="section">
+            <h2>What I Bring</h2>
+            <p>
+              I bring a practical security mindset, curiosity for offensive testing, and a strong interest in vulnerability management workflows. I want to contribute to teams that turn findings into clear, prioritized action and help customers reduce risk with confidence.
+            </p>
+
+            <div class="pillar-grid">
+              <article class="pillar" style="--stripe: var(--tac-cyan);">
+                <h3>Vulnerability Assessment</h3>
+                <p>Interest in identifying weaknesses, validating exposure, documenting impact, and supporting clear remediation paths.</p>
+              </article>
+              <article class="pillar" style="--stripe: var(--tac-teal);">
+                <h3>Risk-Based Scoring</h3>
+                <p>Focus on prioritizing vulnerabilities by exploitability, business impact, asset context, and real-world risk.</p>
+              </article>
+              <article class="pillar" style="--stripe: var(--tac-blue);">
+                <h3>ESOF Platform Mindset</h3>
+                <p>Motivation to work with product-led vulnerability management, reporting, automation, and enterprise security workflows.</p>
+              </article>
+              <article class="pillar" style="--stripe: #ffffff;">
+                <h3>Penetration Testing</h3>
+                <p>Curiosity for structured testing, attacker thinking, secure validation, and communicating findings with precision.</p>
+              </article>
+            </div>
+
+            <div class="tags" aria-label="Key skills">
+              <span class="tag">Vulnerability Assessment</span>
+              <span class="tag">Risk-Based Scoring</span>
+              <span class="tag">ESOF Platform</span>
+              <span class="tag">Enterprise Security</span>
+              <span class="tag">Pen Testing</span>
+              <span class="tag">Cybersecurity Product Mindset</span>
+            </div>
+          </section>
+
+          <section class="section commitment">
+            <h2>Commitment</h2>
+            <p>
+              If given the opportunity, I will bring consistency, integrity, and a strong learning mindset to TAC Security India. I am ready to contribute to vulnerability analysis, testing discipline, reporting clarity, and security research tasks that support customer trust.
+            </p>
+            <p>
+              I would be grateful for the chance to discuss how my interest in vulnerability management, enterprise security, and penetration testing can support TAC Security's mission.
+            </p>
+          </section>
+        </div>
+
+        <aside class="side-panel" aria-label="Applicant details">
+          <section class="profile-card">
+            <div class="avatar" aria-hidden="true">SC</div>
+            <h2>Shubhankar Chavan</h2>
+            <p class="sub">MIT-ADT University<br />Vulnerability Management Specialist / Pen Tester applicant</p>
+
+            <div class="contact-list">
+              <a class="contact-link" href="tel:+919657526862"><span class="dot" style="--dot: var(--tac-cyan);"></span>+91-9657526862</a>
+              <a class="contact-link" href="mailto:shubhankarchavan01@gmail.com"><span class="dot" style="--dot: var(--tac-teal);"></span>shubhankarchavan01@gmail.com</a>
+              <a class="contact-link" href="https://shubhankargithub.github.io/SHUBHANKAR/" target="_blank" rel="noopener"><span class="dot" style="--dot: var(--tac-blue);"></span>Portfolio</a>
+              <a class="contact-link" href="https://github.com/shubhankargithub" target="_blank" rel="noopener"><span class="dot" style="--dot: #ffffff;"></span>GitHub</a>
+              <a class="contact-link" href="https://www.linkedin.com/in/shubhankarchavan/" target="_blank" rel="noopener"><span class="dot" style="--dot: var(--tac-cyan);"></span>LinkedIn</a>
+              <a class="contact-link" href="http://g.co/kgs/Z9ug8w" target="_blank" rel="noopener"><span class="dot" style="--dot: var(--tac-teal);"></span>Google Profile</a>
+            </div>
+          </section>
+
+          <section class="mini-panel score-card">
+            <div class="score">72</div>
+            <p><strong>Risk-first thinking</strong><br />Prioritize verified weaknesses by urgency, exploitability, and business relevance.</p>
+          </section>
+
+          <section class="mini-panel">
+            <h3>Career Target</h3>
+            <p>To support a cybersecurity product team that helps enterprises detect, prioritize, and reduce vulnerability risk at scale.</p>
+          </section>
+
+          <section class="mini-panel">
+            <h3>Company Links</h3>
+            <p>
+              <a href="https://tacsecurity.com/careers/" target="_blank" rel="noopener">tacsecurity.com/careers</a><br />
+              <a href="https://tacsecurity.com/careers/" target="_blank" rel="noopener">TAC Security Job Portal</a>
+            </p>
+          </section>
+        </aside>
+      </section>
+
+      <footer class="closing">
+        <section class="signature">
+          <p>
+            Sincerely,<br />
+            <strong>Shubhankar Chavan</strong>
+            MIT-ADT University
+          </p>
+          <a class="cta" href="mailto:hr@tacsecurity.com?subject=Application%20for%20Vulnerability%20Management%20Specialist%20%2F%20Pen%20Tester%20-%20Shubhankar%20Chavan">Email HR</a>
+        </section>
+
+        <section class="wish">
+          <h2>Wishing TAC Security India continued success and leadership in risk-based vulnerability management and enterprise cybersecurity.</h2>
+        </section>
+        <p class="print-note">Prepared as a single-file HTML application letter.</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
